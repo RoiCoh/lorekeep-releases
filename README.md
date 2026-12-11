@@ -1,4 +1,6 @@
-# Lorekeep
+<p align="center"><img src=".github/lorekeep-icon.png" width="128" height="128" alt="Lorekeep"></p>
+
+<h1 align="center">Lorekeep</h1>
 
 Lorekeep is a desktop app for running tabletop RPG campaigns (D&D 5e): your campaign's pages, maps, encounters, initiative and
 the rules reference in one window, in English or Hebrew. This page holds the Windows installers only: no source code.
