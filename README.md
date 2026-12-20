@@ -34,6 +34,10 @@ It doesn't update itself: it says when a new version is out, and you put the new
 Your players don't need this app: the player app runs on their phones at
 **[roicoh.github.io/lorekeep-player](https://roicoh.github.io/lorekeep-player/)** (add it to the home screen to install it).
 
+To send updates straight to your players' phones, Lorekeep needs your own free Firebase project (from version 145 there is no
+shared one). Set it up once, in about 15 minutes, with **[the guide](docs/firebase/README.md)**, then paste it in
+Settings › This computer › Players' phones. Without it everything else works, and updates go to players as files or chat messages.
+
 ## Files on each release
 
 | File | What it is |
