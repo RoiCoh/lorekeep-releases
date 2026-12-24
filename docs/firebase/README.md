@@ -119,7 +119,7 @@ Lorekeep's desktop app signs you in through your browser. Google needs a client 
 > If Google asks you to set up the **Google Auth Platform** first, enter an app name (for example `Lorekeep`) and your email, pick **External**, and finish. Then check **Audience**: if it says **Testing**, add your own Google account under **Test users** (or click **Publish app**).
 
 ## 7. Paste everything into Lorekeep
-1. In the Lorekeep desktop app open **Settings › This computer**. Find the **Players' phones** card and click **Set up your Firebase project…** (older versions: **Use your own Firebase project…**). The Players' updates dialog's **Set up…** button opens the same card.
+1. In the Lorekeep desktop app open **Settings › Data and app › This computer** (before version 147: **Settings › This computer**). Find the **Players' phones** card and click **Set up your Firebase project…**. The **Players** page has a button that opens the same card.
 
 1. Paste the config from step 5 into **Firebase config**. Lorekeep fills in **Database URL** from it; if it stays empty, paste the address from step 2.
 
@@ -127,7 +127,7 @@ Lorekeep's desktop app signs you in through your browser. Google needs a client 
 
 1. Click **Sign in with Google to send to phones**. Your browser opens; pick your account and allow it. Back in Lorekeep the card says you're signed in on your own project.
 
-1. Make a link for each player (in the Players' updates dialog) and send it. If you used Lorekeep's phone updates before version 145, make new links: the old ones no longer work.
+1. Open **Party › Players** and press **Copy phone link** beside each player (before version 147: in the Players' updates dialog). Send each player only their own link. On an iPhone, the player first adds Lorekeep to the Home Screen, then taps **Open what your DM sent** in it and pastes the link. If you used Lorekeep's phone updates before version 145, make new links: the old ones no longer work.
 
 ![Settings › This computer › Players' phones, with the form open. Values are made up.](img/23-lk-form.png)
 
@@ -140,9 +140,10 @@ Lorekeep's desktop app signs you in through your browser. Google needs a client 
 | Google sign-in is off in your Firebase project | Step 4: Authentication › Sign-in method › Google › Enable, then Save. |
 | Google refused the client ID or secret | Step 6: the client must be a **Desktop app** in the **same** project as the database. Paste both again; if the secret is lost, add a new secret to the client. |
 | Not signed in, and Google said the app is being tested | Google Auth Platform › Audience: add your Google account under Test users, or set the app to In production. |
+| Your Firebase project refused to write (before version 147: Sending to phones isn't set up yet) | Step 3: paste the rules into Realtime Database › Rules and click **Publish**. A new database refuses everything until then. |
 | That isn't a Realtime Database URL | The config had no `databaseURL`. Copy the address from Realtime Database › Data into Database URL. |
 | A player's phone gets nothing, or says the link no longer works | The link was made before you set up your own project. Make a new link for that player and send it again. |
 
-Moving to another Firebase project later? **Settings › This computer › Players' phones › Change…**, then sign in again and send new links.
+Moving to another Firebase project later? **Settings › Data and app › This computer › Players' phones › Change…**, then sign in again and send new links.
 
 _The pictures come from a throwaway project made for this guide and deleted afterwards. Every name, email, ID and key in them is made up. The rules above are `tools/sync/rules.json` in Lorekeep's code._
